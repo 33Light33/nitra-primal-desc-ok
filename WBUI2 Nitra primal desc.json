@@ -1,0 +1,72 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 1,
+			"hideicon": false,
+			"hideiconafter": 1,
+			"iconurl": "",
+			"disableicontext": false,
+			"iconposition": 1,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": false,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 2,
+				"buttontext": "<TextStyle.Red> Welcome </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Welcome On Light's servers </>",
+						"text": "   \r\n\r\n\r\n Hi, all Community has been a close-knit community of gamers since January 2016. 1 Owner 3 Admins to help you ingame and on discord. System ticket on discord.\r\nI offer 28 servers between ASE & ASA with different dinos mods.\r\n\r\n      1. F1 For shop - Hold X on XBOX - Hold square on PS5\r\n      2. Option in teleporter to travel between cluster.\r\n      3. Dino finder in your inventory click on map and open finder.\r\n      4. Tab donation to buy item and dinos.\r\n      5.To find my other ASA servers click on the TUTO link at the    bottom. I propose Primal / Annunaki / Omega / Supreme / Dox.\r\n       \r\n\r\n    The other servers have an automatic crossplay store and each server has 100 slots. I use Nitrado to do the advertising on my dedicated servers more powerful. Join the discord.       \r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> Settings </>",
+						"text": "      \r\n\r\n\r\n          ● XP: x10, Harvest: x50, Taming: x20\r\n          ● Breed x10, Gestation: x10, Egg Hatch: x10\r\n          ● Player Level: 105\r\n          ● Level Wild 600 - After Tame 900\r\n          ● Keep all your Stuff on Death with (Death Inventory Keeper)\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Rules </>",
+				"imageurl": "https://i.imgur.com/YqOg6z4.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Rules </>",
+						"text": "\r\n\r\n\r\n\r\n1. Do not undermesh, glitch, exploit, insults, racism, abuse or cheat.\r\n2. Forbidden to spam foundations to excess. (This applies to all structures). 9 Platforms ocean per tribe.\r\n3. Don't build too close to another base.\r\n4. Generated boss dinos are 'FORBIDDEN' in other players' bases. if I have a report with proof its a ban.\r\n5. Your inventory will not be replaced if it is lost. As such please make BPs of any items, clone all your tames and soultrap them and put ALL in a DS VAULT.\r\n6. Pick up your trap after taming.\r\n7. Don’t use Ark Data to transfert your dinos and stuffs between cluster. NO REFUND.\r\n8. Forbidden on setting up a personal store ... Rip structures.\r\n9. For ASA NItrado use DS Structures Mods and Put 2 shields to protect your bases a big and a little to avoid wild dinos destroy your benchs stuffs & dinos....\r\n10. I can't guarantee the stability of nitrados servers, I use them to advertise my dedicated servers. That's why I won't be held responsible for lost items/dinos bought in stores after a crash a bug saves or a wild dino who destroy structures....."
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Donation </>",
+				"imageurl": "https://i.imgur.com/zDVrnF1.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Donation </>",
+						"text": "   \r\n\r\n  By default, you start with 0 points and you have 30 points every 20 minutes.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n     In you character click on AAT to find your EOSID.\r\n     After purchase, wait 2 minutes for your kit to be in your inventory LINK DONATE\r\n     All donations allow to keep the server alive and to buy new slots.\r\n"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "<TextStyle.Violet> Discord </>",
+				"url": "https://discord.gg/ck53jj2EB5"
+			},
+			{
+				"text": "<TextStyle.Yellow> Donate </>",
+				"url": "https://light.tip4serv.com/category/primal-descended-1"
+			},
+			{
+				"text": "<TextStyle.Red> TUTO </>",
+				"url": "https://www.youtube.com/watch?v=aHQ626sIsdw"
+			}
+		],
+		"version": 2
+	}
+}
